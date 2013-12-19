@@ -5,8 +5,8 @@ To develop on this jQuery plugin fork the code and start making pull requests. B
 ## Pull Request Format
 
 Pull Requests should ...
-* ... fulfill the definition of done.
-* 
+* ... fulfill the [Definition of Done].
+* ... conform to the projects [Code format]
 
 # Compiling
 
