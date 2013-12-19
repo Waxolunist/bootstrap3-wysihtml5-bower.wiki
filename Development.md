@@ -8,7 +8,6 @@ Pull Requests should ...
 * ... do not contain any changes in paths which contain the path '_dist_' or '_generated_', although they are in the repository. They only get updated in the repository when a release is done. This makes changes in the code much clearer.
 
 ## Compiling
-
 Grunt is used for compiling the code. Following task definitions exist.
 
 ### (default) 
@@ -16,3 +15,9 @@ To compile the code fully just run 'grunt'. It generates the templates and comma
 
 ### dev
 This target only generates the templates and commands. This is useful during development.
+
+## During development
+Development is done with the file '_index-dev.html_'. In the long run a livereload version is thinkable.
+
+## Testing
+For testing Qunit is used.
