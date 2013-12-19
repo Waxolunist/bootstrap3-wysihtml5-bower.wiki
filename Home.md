@@ -6,5 +6,5 @@ Welcome to the bootstrap3-wysihtml5-bower wiki!
 
 ## Contributors
 
-* [https://github.com/Waxolunist](Waxolunist)
-* [https://github.com/Garito](Garito)
+* [Waxolunist](https://github.com/Waxolunist)
+* [Garito](https://github.com/Garito)
