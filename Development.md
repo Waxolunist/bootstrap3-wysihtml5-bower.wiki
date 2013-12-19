@@ -17,7 +17,7 @@ To compile the code fully just run 'grunt'. It generates the templates and comma
 This target only generates the templates and commands. This is useful during development.
 
 ## During development
-Development is done with the file '_index-dev.html_'. In the long run a livereload version is thinkable.
+Development is done with the file '_index-dev.html_'. In the long run a livereload version is thinkable. This is also the file where I test pull requests.
 
 ## Testing
 For testing Qunit is used.
