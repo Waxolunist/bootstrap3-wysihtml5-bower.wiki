@@ -1,5 +1,8 @@
 Welcome to the bootstrap3-wysihtml5-bower wiki!
 
+* Features
+  * [[Custom Templates]]
+
 * [[Development]]
   * [[Code format]]
   * [[Definition of Done]]
