@@ -5,8 +5,13 @@ Welcome to the bootstrap3-wysihtml5-bower wiki!
 
 * [[Development]]
   * [[Code format]]
+  * [[Testing]]
+  * [[Pull Requests]]
   * [[Definition of Done]]
   * [[Checklist Release]]
+
+* Organization
+  * [[Kanbanboard|https://huboard.com/Waxolunist/bootstrap3-wysihtml5-bower]]
 
 ## Versions
 
@@ -18,7 +23,7 @@ Welcome to the bootstrap3-wysihtml5-bower wiki!
 Version 0.2.x of this is the current stable release. This version is stable. Only small features will be added to this version. Translations and bug fixes are going into this version.
 
 ### 0.3.x
-This version will add typography classes from bootstrap and bigger features will be added. This version is in alpha state. The concrete scope is not defined at this moment.
+This version is maintained as well. In this version I have mainly switched to a still maintained version of wysihtml5 and big code clean ups are following. Goal is great editing experience.
 
 ## Contributors
 

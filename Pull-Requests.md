@@ -1,0 +1,1 @@
+When making pull requests, make sure to read the [[Definition of Done]] first. Also don't commit any changes in the dist folder, because changes are harder to follow if the compiled artifacts are pulled in. 
