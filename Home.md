@@ -1,5 +1,8 @@
 Welcome to the bootstrap3-wysihtml5-bower wiki!
 
+* Configuration
+  * [[Parser Rules]]
+
 * Features
   * [[Custom Templates]]
 
